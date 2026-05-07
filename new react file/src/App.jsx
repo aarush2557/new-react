@@ -15,7 +15,7 @@ function App() {
 
       <Child name={name} age={age} />
 
-      <hr />
+      
 
       {/* Question 2 */}
       <h1>Fetch API Data</h1>

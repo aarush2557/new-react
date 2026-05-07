@@ -22,7 +22,7 @@ function Users() {
           <h3>Username: {user.username}</h3>
           <p>Email: { user.email } </p>
 
-          <hr />
+        
 
         </div>
       ))}
